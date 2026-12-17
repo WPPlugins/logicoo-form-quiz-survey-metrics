@@ -1,0 +1,21 @@
+/**
+ * Icona del tipo "Net Promoter Score" nel builder di Logicoo Form (contratto del core §2, punto 11): stessa tecnica
+ * delle icone del core (maschera SVG, viewBox 24x24, tratto 2): un indicatore a lancetta.
+ */
+.logicoo-form-builder [data-add-type="lfqsm_nps"]::before {
+	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17a9 9 0 0 1 18 0'/%3E%3Cpath d='M12 17l4.5-5'/%3E%3Ccircle cx='12' cy='17' r='1'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17a9 9 0 0 1 18 0'/%3E%3Cpath d='M12 17l4.5-5'/%3E%3Ccircle cx='12' cy='17' r='1'/%3E%3C/svg%3E");
+}
+
+/**
+ * Icona della Likert: una griglia di tre righe con un punto scelto per riga. Il tipo di una singola affermazione
+ * (`lfqsm_likert_row`) esiste solo nella pagina pubblica, mai nel builder: il suo pulsante non si mostra.
+ */
+.logicoo-form-builder [data-add-type="lfqsm_likert"]::before {
+	-webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M3 6h18M3 12h18M3 18h18'/%3E%3Ccircle cx='15' cy='6' r='1.5' fill='%23000'/%3E%3Ccircle cx='9' cy='12' r='1.5' fill='%23000'/%3E%3Ccircle cx='18' cy='18' r='1.5' fill='%23000'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M3 6h18M3 12h18M3 18h18'/%3E%3Ccircle cx='15' cy='6' r='1.5' fill='%23000'/%3E%3Ccircle cx='9' cy='12' r='1.5' fill='%23000'/%3E%3Ccircle cx='18' cy='18' r='1.5' fill='%23000'/%3E%3C/svg%3E");
+}
+
+.logicoo-form-builder [data-add-type="lfqsm_likert_row"] {
+	display: none !important;
+}

@@ -1,0 +1,579 @@
+/**
+ * Pagina "Metrics" di Logicoo Form Quiz & Survey Metrics: elenco dei form, report, stampa.
+ */
+
+/* Tabelle che scorrono nella loro regione sugli schermi stretti (regione focalizzabile con la tastiera). */
+.lfqsm-forms-region,
+.lfqsm-table-region {
+	overflow-x: auto;
+	margin-bottom: 1em;
+}
+
+.lfqsm-forms-region:focus,
+.lfqsm-table-region:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.lfqsm-forms td,
+.lfqsm-forms th {
+	vertical-align: middle;
+}
+
+.lfqsm-forms progress {
+	vertical-align: middle;
+	max-width: 100%;
+}
+
+/* Opzioni della vista. */
+.lfqsm-controls {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 4px 16px 0;
+	margin: 1em 0;
+}
+
+.lfqsm-controls__fields {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 24px;
+	align-items: flex-start;
+}
+
+.lfqsm-controls__fields > p,
+.lfqsm-custom {
+	margin: 12px 0;
+}
+
+.lfqsm-custom {
+	border: 0;
+	padding: 0;
+	min-width: 0;
+}
+
+.lfqsm-custom legend {
+	padding: 0;
+	margin-bottom: 4px;
+}
+
+.lfqsm-custom__hint {
+	color: #50575e;
+}
+
+.lfqsm-custom input[type="date"] {
+	max-width: 100%;
+}
+
+.lfqsm-controls__check {
+	max-width: 22em;
+}
+
+.lfqsm-summary p {
+	font-size: 14px;
+}
+
+/* Cifre dei lead (M5b). */
+.lfqsm-leads {
+	margin-bottom: 1.5em;
+}
+
+.lfqsm-leads h2 {
+	margin: 1em 0 0.5em;
+}
+
+.lfqsm-kpis {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0;
+}
+
+.lfqsm-kpi {
+	min-width: 140px;
+	padding: 10px 14px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 2px;
+}
+
+.lfqsm-kpi dt {
+	margin: 0 0 4px;
+	color: #50575e;
+}
+
+.lfqsm-kpi dd {
+	margin: 0;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.lfqsm-kpi dd .lfqsm-delta {
+	font-size: 13px;
+	font-weight: 400;
+}
+
+.lfqsm-leads-off {
+	color: #50575e;
+}
+
+/* Spiegazione delle cifre. */
+.lfqsm-help {
+	margin: 1em 0 1.5em;
+	max-width: 60em;
+}
+
+.lfqsm-help summary {
+	cursor: pointer;
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.lfqsm-help summary:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.lfqsm-help dt {
+	font-weight: 600;
+	margin-top: 0.75em;
+}
+
+.lfqsm-help dd {
+	margin-left: 0;
+}
+
+/* Domande. */
+.lfqsm-question {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 0 16px 8px;
+	margin: 0 0 20px;
+	max-width: 90em;
+}
+
+.lfqsm-question h2 {
+	font-size: 1.2em;
+	margin: 16px 0 4px;
+}
+
+.lfqsm-question__meta {
+	margin-top: 0;
+	color: #50575e;
+}
+
+.lfqsm-bases {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 20px;
+	margin: 8px 0;
+	padding: 0;
+	list-style: none;
+}
+
+.lfqsm-bases li {
+	margin: 0;
+}
+
+.lfqsm-sample {
+	border-left: 4px solid #72aee6;
+	background: #f0f6fc;
+	padding: 6px 10px;
+}
+
+.lfqsm-sample--tiny {
+	border-left-color: #dba617;
+	background: #fcf9e8;
+}
+
+.lfqsm-leader {
+	font-size: 14px;
+}
+
+.lfqsm-chart--donut,
+.lfqsm-chart--histogram {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px 24px;
+	align-items: flex-start;
+}
+
+.lfqsm-chart--donut .lfqsm-table-region,
+.lfqsm-chart--histogram .lfqsm-table-region {
+	flex: 1 1 22em;
+	min-width: 0;
+}
+
+.lfqsm-nps-score {
+	font-size: 20px;
+}
+
+/* NPS: barra impilata delle tre categorie (le cifre sono nella tabella sotto). */
+.lfqsm-chart--stack {
+	max-width: 480px;
+	margin: 4px 0 12px;
+}
+
+.lfqsm-stack {
+	display: block;
+	width: 100%;
+	height: 16px;
+}
+
+/* Likert (M8b): legenda dei gradi e una barra impilata per affermazione (le cifre sono nella tabella sotto). */
+.lfqsm-chart--likert {
+	max-width: 720px;
+	margin: 4px 0 12px;
+}
+
+.lfqsm-legend {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 16px;
+	margin: 0 0 8px;
+	padding: 0;
+	list-style: none;
+}
+
+.lfqsm-legend .lfqsm-swatch {
+	margin-right: 6px;
+}
+
+.lfqsm-likert-bar {
+	display: grid;
+	grid-template-columns: minmax(8em, 16em) 1fr;
+	gap: 12px;
+	align-items: center;
+	margin-bottom: 6px;
+}
+
+.lfqsm-likert-bar__label {
+	overflow-wrap: anywhere;
+}
+
+.lfqsm-muted {
+	color: #50575e;
+}
+
+.lfqsm-donut {
+	width: 140px;
+	height: 140px;
+	flex: none;
+}
+
+.lfqsm-donut__track,
+.lfqsm-donut__slice {
+	fill: none;
+	stroke-width: 7;
+}
+
+.lfqsm-donut__track {
+	stroke: #f0f0f1;
+}
+
+.lfqsm-histogram {
+	width: 100%;
+	max-width: 320px;
+	height: auto;
+	flex: none;
+}
+
+.lfqsm-histogram__bar {
+	fill: #2271b1;
+}
+
+.lfqsm-histogram__axis {
+	stroke: #50575e;
+	stroke-width: 1;
+}
+
+.lfqsm-histogram text {
+	fill: #1d2327;
+	font-size: 11px;
+}
+
+.lfqsm-table {
+	border-collapse: collapse;
+}
+
+.lfqsm-table thead th {
+	vertical-align: bottom;
+	white-space: normal;
+}
+
+.lfqsm-table th[scope="row"] {
+	font-weight: 400;
+	min-width: 10em;
+}
+
+.lfqsm-table .num {
+	text-align: right;
+}
+
+.lfqsm-table td.num {
+	white-space: nowrap;
+}
+
+.lfqsm-table__pct {
+	min-width: 10em;
+}
+
+td.lfqsm-table__pct {
+	white-space: nowrap;
+}
+
+.lfqsm-bar {
+	display: inline-block;
+	vertical-align: middle;
+	width: calc(100% - 4.5em);
+	min-width: 60px;
+	height: 12px;
+	margin-right: 0.5em;
+}
+
+.lfqsm-bar__track {
+	fill: #dcdcde;
+}
+
+.lfqsm-bar__value {
+	fill: #2271b1;
+}
+
+.lfqsm-bar__ci {
+	stroke: #1d2327;
+	stroke-width: 1.5;
+	fill: none;
+}
+
+.lfqsm-pct {
+	display: inline-block;
+	min-width: 4em;
+	text-align: right;
+}
+
+.lfqsm-swatch {
+	width: 10px;
+	height: 10px;
+	vertical-align: baseline;
+}
+
+.lfqsm-tag {
+	display: inline-block;
+	padding: 0 6px;
+	border: 1px solid #8c8f94;
+	border-radius: 3px;
+	font-size: 12px;
+	color: #3c434a;
+}
+
+.lfqsm-previous,
+.lfqsm-note {
+	color: #50575e;
+}
+
+.lfqsm-row--removed th,
+.lfqsm-row--other th {
+	font-style: italic;
+}
+
+.lfqsm-delta--up,
+.lfqsm-delta--down {
+	font-weight: 600;
+}
+
+/* Scheda "Quiz results" (M6c). */
+.lfqsm-tabs {
+	margin-bottom: 12px;
+}
+
+.lfqsm-quiz-summary {
+	margin: 16px 0;
+	max-width: 60em;
+}
+
+.lfqsm-quiz-summary h2 {
+	margin-bottom: 4px;
+}
+
+.lfqsm-question--items {
+	max-width: none;
+}
+
+.lfqsm-problems {
+	margin: 8px 0 16px;
+	padding: 8px 12px;
+	background: #fcf9e8;
+	border-left: 4px solid #996800;
+	max-width: 60em;
+}
+
+.lfqsm-problems h3 {
+	margin: 4px 0;
+	font-size: 14px;
+}
+
+.lfqsm-problems ul {
+	margin: 4px 0 4px 1.5em;
+	list-style: disc;
+}
+
+.lfqsm-tag--review {
+	border-color: #996800;
+	color: #614200;
+	font-weight: 600;
+}
+
+.lfqsm-row--review th {
+	font-weight: 600;
+}
+
+.lfqsm-empty {
+	font-size: 14px;
+	padding: 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	max-width: 60em;
+}
+
+@media screen and (max-width: 600px) {
+	.lfqsm-question {
+		padding: 0 10px 8px;
+	}
+
+	/* Likert: l'affermazione sopra la sua barra. */
+	.lfqsm-likert-bar {
+		grid-template-columns: 1fr;
+		gap: 2px;
+	}
+
+	/* Barra sopra la percentuale: la cifra resta visibile senza scorrere la tabella. */
+	.lfqsm-table__pct {
+		min-width: 6em;
+	}
+
+	td.lfqsm-table__pct {
+		white-space: normal;
+	}
+
+	.lfqsm-bar {
+		display: block;
+		width: 100%;
+		margin: 0 0 2px;
+	}
+
+	.lfqsm-pct {
+		min-width: 0;
+	}
+}
+
+/* Stampa: solo il report, senza menu, barre e opzioni della vista; nessuna domanda spezzata fra due pagine. */
+@media print {
+	#adminmenumain,
+	#wpadminbar,
+	#wpfooter,
+	#screen-meta,
+	#screen-meta-links,
+	.lfqsm-noprint,
+	.notice-dismiss,
+	.update-nag {
+		display: none !important;
+	}
+
+	#wpcontent,
+	#wpbody-content {
+		margin-left: 0 !important;
+		padding: 0 !important;
+	}
+
+	.lfqsm-help:not([open]) {
+		display: none;
+	}
+
+	.lfqsm-question,
+	.lfqsm-table tr {
+		break-inside: avoid;
+		page-break-inside: avoid;
+	}
+
+	.lfqsm-question {
+		border-color: #8c8f94;
+		max-width: none;
+	}
+
+	/* La tabella delle domande del quiz può superare una pagina: si spezza fra le righe. */
+	.lfqsm-question--items {
+		break-inside: auto;
+		page-break-inside: auto;
+	}
+
+	.lfqsm-problems {
+		border: 1px solid #996800;
+		background: none;
+	}
+
+	.lfqsm-table-region {
+		overflow: visible;
+	}
+
+	/* Tutte le colonne sul foglio A4 (anche margine d'errore, confronto e "Became leads"): testo più piccolo, barra
+	   sopra la percentuale come sugli schermi stretti, celle che vanno a capo. */
+	.lfqsm-table {
+		font-size: 11px;
+	}
+
+	.lfqsm-table th,
+	.lfqsm-table td {
+		padding: 4px 5px;
+	}
+
+	.lfqsm-table th[scope="row"] {
+		min-width: 6em;
+	}
+
+	.lfqsm-table td.num,
+	td.lfqsm-table__pct {
+		white-space: normal;
+	}
+
+	.lfqsm-table__pct {
+		min-width: 5em;
+	}
+
+	.lfqsm-bar {
+		display: block;
+		width: 100%;
+		min-width: 0;
+		margin: 0 0 2px;
+	}
+
+	.lfqsm-pct {
+		min-width: 0;
+	}
+
+	.lfqsm-kpi dd {
+		font-size: 16px;
+	}
+
+	.lfqsm-delta {
+		white-space: nowrap;
+	}
+
+	/* Grafico sopra la tabella: il foglio è stretto, la tabella resta intera. */
+	.lfqsm-chart--donut,
+	.lfqsm-chart--histogram {
+		display: block;
+	}
+
+	.lfqsm-donut {
+		display: block;
+		width: 110px;
+		height: 110px;
+		margin-bottom: 8px;
+	}
+
+	.lfqsm-histogram {
+		display: block;
+		max-width: 260px;
+		margin-bottom: 8px;
+	}
+}

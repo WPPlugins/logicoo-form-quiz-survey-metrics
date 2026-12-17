@@ -1,0 +1,298 @@
+/**
+ * Campo NPS di Logicoo Form Quiz & Survey Metrics (M7a): undici radio nativi nascosti dietro la loro etichetta col
+ * numero. Accodato solo nelle pagine con un form che contiene il campo (QM-T-03). Colori e raggi dalle variabili del
+ * core (`--lf-accent`, `--lf-radius`…), con un ripiego se mancano.
+ */
+.lfqsm-nps {
+	width: 100%;
+	max-width: 40em;
+}
+
+.lfqsm-nps__scale {
+	display: grid;
+	grid-template-columns: repeat(11, minmax(0, 1fr));
+	gap: 4px;
+}
+
+.lfqsm-nps__score {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 44px;
+	margin: 0;
+	padding: 0 2px;
+	border: 1px solid var(--lf-input-border-color, #8c8f94);
+	border-radius: var(--lf-radius, 6px);
+	background: var(--lf-input-bg, #fff);
+	color: var(--lf-input-color, #1d2327);
+	font-variant-numeric: tabular-nums;
+	line-height: 1;
+	cursor: pointer;
+	user-select: none;
+}
+
+.lfqsm-nps__score:hover {
+	border-color: var(--lf-accent, #2271b1);
+	box-shadow: inset 0 0 0 1px var(--lf-accent, #2271b1);
+}
+
+.lfqsm-nps__input:checked + .lfqsm-nps__score {
+	border-color: var(--lf-accent, #2271b1);
+	background: var(--lf-accent, #2271b1);
+	color: var(--lf-accent-contrast, #fff);
+	font-weight: 600;
+}
+
+.lfqsm-nps__input:focus-visible + .lfqsm-nps__score {
+	outline: 2px solid var(--lf-accent, #2271b1);
+	outline-offset: 2px;
+}
+
+.lfqsm-nps__ends {
+	display: flex;
+	justify-content: space-between;
+	gap: 1em;
+	margin-top: 0.4em;
+	font-size: 0.875em;
+}
+
+.lfqsm-nps__end--high {
+	text-align: right;
+}
+
+/* Schermi molto stretti: due righe (0–5 e 6–10) invece di undici caselle troppo piccole. */
+@media (max-width: 340px) {
+	.lfqsm-nps__scale {
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+	}
+}
+
+/* Contrasto elevato di Windows: lo sfondo della scelta sparisce, il bordo spesso resta. */
+@media (forced-colors: active) {
+	.lfqsm-nps__input:checked + .lfqsm-nps__score {
+		outline: 3px solid Highlight;
+		outline-offset: -3px;
+	}
+}
+
+.lfqsm-nps-unavailable {
+	font-weight: 600;
+}
+
+/**
+ * Likert a matrice (M8): ogni affermazione è un campo del core a sé, uno sotto l'altro; le righe si allineano perché
+ * condividono la stessa griglia (numero di gradi dalla classe `lfqsm-likert--cols-N`, nessuno stile in linea). Prima lo
+ * spazio stretto (affermazione sopra, gradi in colonna col testo visibile), poi la griglia quando il campo è abbastanza
+ * largo per il suo numero di gradi (container query: conta la larghezza del form, non dello schermo).
+ */
+.lfqsm-likert--cols-2 { --lfqsm-likert-cols: 2; }
+.lfqsm-likert--cols-3 { --lfqsm-likert-cols: 3; }
+.lfqsm-likert--cols-4 { --lfqsm-likert-cols: 4; }
+.lfqsm-likert--cols-5 { --lfqsm-likert-cols: 5; }
+.lfqsm-likert--cols-6 { --lfqsm-likert-cols: 6; }
+.lfqsm-likert--cols-7 { --lfqsm-likert-cols: 7; }
+.lfqsm-likert--cols-8 { --lfqsm-likert-cols: 8; }
+.lfqsm-likert--cols-9 { --lfqsm-likert-cols: 9; }
+.lfqsm-likert--cols-10 { --lfqsm-likert-cols: 10; }
+.lfqsm-likert--cols-11 { --lfqsm-likert-cols: 11; }
+
+.lfqsm-likert {
+	container-type: inline-size;
+}
+
+/* Le righe dopo la prima stanno attaccate: sono una sola domanda (annulla lo spazio fra i campi del core). */
+.logicoo-form-field-col:has(> .lfqsm-likert:not(.lfqsm-likert--first)) {
+	margin-top: calc(-1 * var(--lf-field-spacing, 18px));
+}
+
+.lfqsm-likert__head {
+	margin-bottom: 0.25em;
+}
+
+.lfqsm-likert__headings {
+	display: none;
+}
+
+.lfqsm-likert__row {
+	padding: 0.6em 0;
+	border-top: 1px solid var(--lf-input-border-color, #c3c4c7);
+}
+
+.lfqsm-likert__statement {
+	display: block;
+	margin-bottom: 0.25em;
+	font-weight: 600;
+}
+
+.lfqsm-likert__choice {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+	min-height: 44px;
+	margin: 0;
+	cursor: pointer;
+}
+
+.lfqsm-likert__input {
+	flex: none;
+	width: 1.25em;
+	height: 1.25em;
+	margin: 0;
+	accent-color: var(--lf-accent, #2271b1);
+	cursor: pointer;
+}
+
+.lfqsm-likert__input:focus-visible {
+	outline: 2px solid var(--lf-accent, #2271b1);
+	outline-offset: 2px;
+}
+
+@container (min-width: 24em) {
+	:is(.lfqsm-likert--cols-2, .lfqsm-likert--cols-3, .lfqsm-likert--cols-4, .lfqsm-likert--cols-5) .lfqsm-likert__grid {
+		display: grid;
+		grid-template-columns: minmax(7em, 2fr) repeat(var(--lfqsm-likert-cols), minmax(3em, 1fr));
+		align-items: center;
+		column-gap: 0.25em;
+	}
+
+	:is(.lfqsm-likert--cols-2, .lfqsm-likert--cols-3, .lfqsm-likert--cols-4, .lfqsm-likert--cols-5) .lfqsm-likert__headings {
+		padding-bottom: 0.35em;
+		font-size: 0.875em;
+		line-height: 1.25;
+		text-align: center;
+	}
+
+	:is(.lfqsm-likert--cols-2, .lfqsm-likert--cols-3, .lfqsm-likert--cols-4, .lfqsm-likert--cols-5) .lfqsm-likert__row {
+		padding: 0;
+	}
+
+	:is(.lfqsm-likert--cols-2, .lfqsm-likert--cols-3, .lfqsm-likert--cols-4, .lfqsm-likert--cols-5) .lfqsm-likert__statement {
+		margin: 0;
+		padding: 0.5em 0.5em 0.5em 0;
+		font-weight: inherit;
+	}
+
+	:is(.lfqsm-likert--cols-2, .lfqsm-likert--cols-3, .lfqsm-likert--cols-4, .lfqsm-likert--cols-5) .lfqsm-likert__choice {
+		justify-content: center;
+		align-self: stretch;
+	}
+
+	:is(.lfqsm-likert--cols-2, .lfqsm-likert--cols-3, .lfqsm-likert--cols-4, .lfqsm-likert--cols-5) .lfqsm-likert__choice:hover {
+		background: color-mix(in srgb, var(--lf-accent, #2271b1) 8%, transparent);
+	}
+
+	/* Il testo del grado resta per gli screen reader; a schermo lo dice l'intestazione della colonna. */
+	:is(.lfqsm-likert--cols-2, .lfqsm-likert--cols-3, .lfqsm-likert--cols-4, .lfqsm-likert--cols-5) .lfqsm-likert__level {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		margin: -1px;
+		padding: 0;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+}
+
+@container (min-width: 31em) {
+	:is(.lfqsm-likert--cols-6, .lfqsm-likert--cols-7) .lfqsm-likert__grid {
+		display: grid;
+		grid-template-columns: minmax(7em, 2fr) repeat(var(--lfqsm-likert-cols), minmax(3em, 1fr));
+		align-items: center;
+		column-gap: 0.25em;
+	}
+
+	:is(.lfqsm-likert--cols-6, .lfqsm-likert--cols-7) .lfqsm-likert__headings {
+		padding-bottom: 0.35em;
+		font-size: 0.875em;
+		line-height: 1.25;
+		text-align: center;
+	}
+
+	:is(.lfqsm-likert--cols-6, .lfqsm-likert--cols-7) .lfqsm-likert__row {
+		padding: 0;
+	}
+
+	:is(.lfqsm-likert--cols-6, .lfqsm-likert--cols-7) .lfqsm-likert__statement {
+		margin: 0;
+		padding: 0.5em 0.5em 0.5em 0;
+		font-weight: inherit;
+	}
+
+	:is(.lfqsm-likert--cols-6, .lfqsm-likert--cols-7) .lfqsm-likert__choice {
+		justify-content: center;
+		align-self: stretch;
+	}
+
+	:is(.lfqsm-likert--cols-6, .lfqsm-likert--cols-7) .lfqsm-likert__choice:hover {
+		background: color-mix(in srgb, var(--lf-accent, #2271b1) 8%, transparent);
+	}
+
+	/* Il testo del grado resta per gli screen reader; a schermo lo dice l'intestazione della colonna. */
+	:is(.lfqsm-likert--cols-6, .lfqsm-likert--cols-7) .lfqsm-likert__level {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		margin: -1px;
+		padding: 0;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+}
+
+@container (min-width: 44em) {
+	:is(.lfqsm-likert--cols-8, .lfqsm-likert--cols-9, .lfqsm-likert--cols-10, .lfqsm-likert--cols-11) .lfqsm-likert__grid {
+		display: grid;
+		grid-template-columns: minmax(7em, 2fr) repeat(var(--lfqsm-likert-cols), minmax(3em, 1fr));
+		align-items: center;
+		column-gap: 0.25em;
+	}
+
+	:is(.lfqsm-likert--cols-8, .lfqsm-likert--cols-9, .lfqsm-likert--cols-10, .lfqsm-likert--cols-11) .lfqsm-likert__headings {
+		padding-bottom: 0.35em;
+		font-size: 0.875em;
+		line-height: 1.25;
+		text-align: center;
+	}
+
+	:is(.lfqsm-likert--cols-8, .lfqsm-likert--cols-9, .lfqsm-likert--cols-10, .lfqsm-likert--cols-11) .lfqsm-likert__row {
+		padding: 0;
+	}
+
+	:is(.lfqsm-likert--cols-8, .lfqsm-likert--cols-9, .lfqsm-likert--cols-10, .lfqsm-likert--cols-11) .lfqsm-likert__statement {
+		margin: 0;
+		padding: 0.5em 0.5em 0.5em 0;
+		font-weight: inherit;
+	}
+
+	:is(.lfqsm-likert--cols-8, .lfqsm-likert--cols-9, .lfqsm-likert--cols-10, .lfqsm-likert--cols-11) .lfqsm-likert__choice {
+		justify-content: center;
+		align-self: stretch;
+	}
+
+	:is(.lfqsm-likert--cols-8, .lfqsm-likert--cols-9, .lfqsm-likert--cols-10, .lfqsm-likert--cols-11) .lfqsm-likert__choice:hover {
+		background: color-mix(in srgb, var(--lf-accent, #2271b1) 8%, transparent);
+	}
+
+	/* Il testo del grado resta per gli screen reader; a schermo lo dice l'intestazione della colonna. */
+	:is(.lfqsm-likert--cols-8, .lfqsm-likert--cols-9, .lfqsm-likert--cols-10, .lfqsm-likert--cols-11) .lfqsm-likert__level {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		margin: -1px;
+		padding: 0;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+}
+
+@media print {
+	.lfqsm-likert__input {
+		accent-color: #000;
+	}
+}

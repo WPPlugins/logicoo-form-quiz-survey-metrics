@@ -1,0 +1,26 @@
+/**
+ * Riquadro "Quiz & survey metrics" nella modifica del form.
+ */
+.lfqsm-panel__title {
+	margin: 0.5em 0;
+	font-size: 1.1em;
+}
+
+.lfqsm-panel__conditions {
+	margin: 1em 0;
+	max-width: 60em;
+}
+
+/* Domande del report (M9a). */
+.lfqsm-panel__questions {
+	max-width: 60em;
+	margin: 0.5em 0;
+}
+
+.lfqsm-panel__questions th[scope="row"] {
+	font-weight: 400;
+}
+
+.lfqsm-panel__questions td {
+	width: 10em;
+}

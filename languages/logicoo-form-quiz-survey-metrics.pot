@@ -1,0 +1,2280 @@
+# Copyright (C) 2026 Logicoo.dev
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Logicoo Form Quiz & Survey Metrics 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/logicoo-form-quiz-survey-metrics\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T19:26:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: logicoo-form-quiz-survey-metrics\n"
+
+#. Plugin Name of the plugin
+#: logicoo-form-quiz-survey-metrics.php
+#: src/Diagnostics/SiteHealth.php:158
+#: src/Privacy/PrivacyPolicy.php:41
+msgid "Logicoo Form Quiz & Survey Metrics"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: logicoo-form-quiz-survey-metrics.php
+msgid "https://logicoo.dev/wordpress-solutions/logicoo-form-addons/"
+msgstr ""
+
+#. Description of the plugin
+#: logicoo-form-quiz-survey-metrics.php
+msgid "Survey results, quiz analytics and lead conversion for Logicoo Form: charts, per-question stats and exports, computed on your own server."
+msgstr ""
+
+#. Author of the plugin
+#: logicoo-form-quiz-survey-metrics.php
+msgid "Logicoo.dev"
+msgstr ""
+
+#. Author URI of the plugin
+#: logicoo-form-quiz-survey-metrics.php
+msgid "https://logicoo.dev/"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:60
+#: src/Feature/MetricsFeature.php:47
+msgid "Quiz & survey metrics"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:68
+msgid "The metrics settings are edited with JavaScript, like the rest of the form builder."
+msgstr ""
+
+#. translators: 1: repeating group label, 2: field label.
+#. translators: 1: repeating group label, 2: question label.
+#. translators: 1: question of a Likert scale, 2: one of its statements.
+#: src/Admin/BuilderPanel.php:98
+#: src/Admin/QuizView.php:572
+#: src/Admin/ReportPage.php:497
+#: src/Admin/ReportPage.php:519
+#: src/Admin/ReportView.php:203
+#: src/Fields/LikertResolver.php:74
+#: src/Fields/LikertTranslations.php:83
+#, php-format
+msgid "%1$s — %2$s"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:144
+msgid "The metrics settings could not be loaded. Reload the page."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:145
+msgid "Turn on \"Quiz & survey metrics\" in the Features settings of this form to set up its metrics."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:146
+#: src/Admin/QuizView.php:93
+#: src/Admin/ReportCsv.php:223
+#: src/Admin/ReportCsv.php:261
+#: src/Admin/ReportCsv.php:553
+#: src/Admin/ReportCsv.php:637
+#: src/Admin/ReportPage.php:289
+#: src/Admin/ReportPage.php:312
+msgid "Leads"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:147
+msgid "An entry counts as a lead when it matches these conditions, for example when the email field is filled in or consent is checked. Leave the rule empty if this form does not collect leads."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:148
+msgid "When you change the rule and update the form, the existing entries are recalculated in the background."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:149
+msgid "Lead rule"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:150
+msgid "No rule: this form shows no lead figures."
+msgstr ""
+
+#. translators: %s: label of the email field.
+#: src/Admin/BuilderPanel.php:152
+#, php-format
+msgid "Use the suggested rule: \"%s\" is filled in"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:153
+msgid "The rule can have up to 50 conditions."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:154
+msgid "The condition editor of Logicoo Form is not available. Update Logicoo Form."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:155
+msgid "View the results of this form"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:156
+msgid "Questions in the report"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:157
+msgid "A hidden question keeps its data: show it again at any time and its figures come back at once."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:158
+msgid "In a repeating group an answer counts once per entry, even when an option is chosen in several rows. \"Count every row\" counts each row instead."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:159
+msgid "Questions added since the last update appear here after you update the form."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:160
+msgid "This form has no questions that can be analyzed yet."
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:161
+#: src/Admin/QuizView.php:456
+#: src/Admin/ReportCsv.php:239
+#: src/Fields/LikertRowField.php:92
+msgid "Question"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:162
+msgid "Hide from report"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:163
+msgid "Count every row"
+msgstr ""
+
+#: src/Admin/BuilderPanel.php:164
+msgid "(removed from the form)"
+msgstr ""
+
+#: src/Admin/EntryDetail.php:65
+#: src/Admin/SettingsPage.php:149
+#: src/Admin/SettingsPage.php:218
+msgid "Metrics"
+msgstr ""
+
+#: src/Admin/EntryDetail.php:86
+msgid "Not recorded in the metrics yet"
+msgstr ""
+
+#: src/Admin/EntryDetail.php:88
+#: src/Diagnostics/SiteHealth.php:152
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/EntryDetail.php:88
+#: src/Diagnostics/SiteHealth.php:153
+msgid "No"
+msgstr ""
+
+#. translators: %s: "Yes" or "No".
+#: src/Admin/EntryDetail.php:92
+#, php-format
+msgid "%s (being recalculated with the new lead rule)"
+msgstr ""
+
+#. translators: %s: "Yes" or "No".
+#: src/Admin/EntryDetail.php:95
+#, php-format
+msgid "%s (counted with a previous lead rule)"
+msgstr ""
+
+#: src/Admin/EntryDetail.php:100
+msgid "Lead"
+msgstr ""
+
+#: src/Admin/EntryDetail.php:106
+#: src/Admin/ReportCsv.php:190
+msgid "Report"
+msgstr ""
+
+#: src/Admin/EntryDetail.php:107
+msgid "Open the metrics report of this form"
+msgstr ""
+
+#: src/Admin/QuizView.php:36
+msgid "No quiz attempts yet: results appear after the first submission of the quiz."
+msgstr ""
+
+#: src/Admin/QuizView.php:36
+msgid "No quiz attempts in this period. Choose a longer period or \"All time\"."
+msgstr ""
+
+#: src/Admin/QuizView.php:68
+#: src/Admin/QuizView.php:269
+#: src/Admin/QuizView.php:310
+#: src/Admin/QuizView.php:372
+#: src/Admin/QuizView.php:651
+#: src/Admin/ReportCsv.php:532
+#: src/Admin/ReportCsv.php:589
+msgid "Attempts"
+msgstr ""
+
+#: src/Admin/QuizView.php:72
+#: src/Admin/ReportCsv.php:594
+msgid "Average score"
+msgstr ""
+
+#: src/Admin/QuizView.php:73
+#: src/Admin/ReportCsv.php:595
+msgid "Median score"
+msgstr ""
+
+#: src/Admin/QuizView.php:77
+#: src/Admin/QuizView.php:652
+#: src/Admin/ReportCsv.php:621
+msgid "Passed"
+msgstr ""
+
+#. translators: 1: percentage, 2: attempts passed, 3: attempts with a pass or fail result.
+#. translators: 1: conversion rate, 2: number of leads, 3: number of entries.
+#: src/Admin/QuizView.php:80
+#: src/Admin/ReportPage.php:304
+#: src/Admin/SettingsPage.php:483
+#, php-format
+msgid "%1$s (%2$s of %3$s)"
+msgstr ""
+
+#: src/Admin/QuizView.php:88
+msgid "Passed: margin of error (95%)"
+msgstr ""
+
+#: src/Admin/QuizView.php:96
+#: src/Admin/ReportCsv.php:647
+msgid "Leads among those who passed"
+msgstr ""
+
+#: src/Admin/QuizView.php:99
+#: src/Admin/ReportCsv.php:656
+msgid "Leads among those who failed"
+msgstr ""
+
+#: src/Admin/QuizView.php:104
+#: src/Admin/ReportPage.php:299
+#: src/Admin/ReportView.php:411
+msgid "Previous period"
+msgstr ""
+
+#: src/Admin/QuizView.php:107
+#: src/Admin/ReportCsv.php:584
+msgid "Quiz summary"
+msgstr ""
+
+#. translators: %s: name of the main scale of the quiz.
+#: src/Admin/QuizView.php:111
+#, php-format
+msgid "Scores of the main scale, %s, as a percentage of the maximum."
+msgstr ""
+
+#. translators: %s: name of the main scale of the quiz.
+#: src/Admin/QuizView.php:111
+#, php-format
+msgid "Scores of the main scale, %s, in points (percentage of the maximum in brackets)."
+msgstr ""
+
+#: src/Admin/QuizView.php:139
+msgid "No attempts"
+msgstr ""
+
+#. translators: %s: number of attempts.
+#: src/Admin/QuizView.php:143
+#, php-format
+msgid "%s attempt"
+msgid_plural "%s attempts"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: average score, 2: change.
+#: src/Admin/QuizView.php:148
+#, php-format
+msgid "average %1$s %2$s"
+msgstr ""
+
+#. translators: 1: percentage passed, 2: change.
+#: src/Admin/QuizView.php:156
+#, php-format
+msgid "passed %1$s %2$s"
+msgstr ""
+
+#. translators: 1: conversion rate, 2: change.
+#: src/Admin/QuizView.php:161
+#, php-format
+msgid "leads %1$s %2$s"
+msgstr ""
+
+#. translators: %s: number of attempts.
+#: src/Admin/QuizView.php:205
+#, php-format
+msgid "%s attempt has incomplete answer details (cut short, missing, or in a format this version cannot read): scores and outcomes count, but its answers to single questions may be missing below."
+msgid_plural "%s attempts have incomplete answer details (cut short, missing, or in a format this version cannot read): scores and outcomes count, but their answers to single questions may be missing below."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of attempts.
+#: src/Admin/QuizView.php:223
+#, php-format
+msgid "Small sample (%s attempt):"
+msgid_plural "Small sample (%s attempts):"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of attempts.
+#: src/Admin/QuizView.php:223
+msgid "averages and percentages can change a lot with a few more attempts."
+msgstr ""
+
+#. translators: %s: scale name.
+#: src/Admin/QuizView.php:245
+#: src/Admin/QuizView.php:267
+#: src/Admin/ReportCsv.php:673
+#, php-format
+msgid "Score distribution: %s"
+msgstr ""
+
+#: src/Admin/QuizView.php:246
+msgid "This scale is no longer in the quiz: its scores stay in the report."
+msgstr ""
+
+#. translators: 1: average score, 2: median score, 3: number of attempts.
+#: src/Admin/QuizView.php:251
+#, php-format
+msgid "Average: %1$s · Median: %2$s · %3$s with a score"
+msgstr ""
+
+#. translators: %s: scale name.
+#: src/Admin/QuizView.php:268
+#: src/Admin/QuizView.php:308
+msgid "Score (%)"
+msgstr ""
+
+#. translators: %s: scale name.
+#: src/Admin/QuizView.php:268
+#: src/Admin/QuizView.php:308
+msgid "Score (points)"
+msgstr ""
+
+#: src/Admin/QuizView.php:270
+#: src/Admin/QuizView.php:311
+msgid "% of attempts with a score"
+msgstr ""
+
+#. translators: %s: name of the main scale.
+#: src/Admin/QuizView.php:303
+#: src/Admin/QuizView.php:653
+#: src/Admin/ReportCsv.php:704
+msgid "Score bands"
+msgstr ""
+
+#. translators: %s: name of the main scale.
+#: src/Admin/QuizView.php:303
+#, php-format
+msgid "Score bands: %s"
+msgstr ""
+
+#: src/Admin/QuizView.php:306
+msgid "Every attempt is placed in the bands the quiz has today, from its score: a band changed later applies to earlier attempts too."
+msgstr ""
+
+#: src/Admin/QuizView.php:309
+#: src/Admin/QuizView.php:371
+msgid "Outcome"
+msgstr ""
+
+#: src/Admin/QuizView.php:313
+#: src/Admin/QuizView.php:378
+#: src/Admin/QuizView.php:672
+#: src/Admin/ReportPage.php:463
+#: src/Admin/ReportView.php:415
+#: src/Admin/ReportView.php:496
+#: src/Admin/ReportView.php:572
+msgid "Became leads"
+msgstr ""
+
+#: src/Admin/QuizView.php:316
+msgid "Leads: margin of error (95%)"
+msgstr ""
+
+#. translators: %s: number of attempts.
+#: src/Admin/QuizView.php:338
+#, php-format
+msgid "%s attempt scored below the first band."
+msgid_plural "%s attempts scored below the first band."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: scale name.
+#: src/Admin/QuizView.php:365
+#: src/Admin/ReportCsv.php:736
+#, php-format
+msgid "Profiles: %s"
+msgstr ""
+
+#. translators: %s: scale name.
+#: src/Admin/QuizView.php:367
+#: src/Admin/ReportCsv.php:738
+#, php-format
+msgid "Outcomes: %s"
+msgstr ""
+
+#: src/Admin/QuizView.php:371
+msgid "Profile"
+msgstr ""
+
+#: src/Admin/QuizView.php:373
+msgid "% of attempts"
+msgstr ""
+
+#. translators: 1: lower bound, 2: upper bound (percentages).
+#: src/Admin/QuizView.php:375
+#: src/Admin/ReportPage.php:295
+#: src/Admin/ReportPage.php:451
+#: src/Admin/ReportView.php:408
+msgid "Margin of error (95%)"
+msgstr ""
+
+#: src/Admin/QuizView.php:386
+#: src/Admin/ReportCsv.php:742
+msgid "pass"
+msgstr ""
+
+#: src/Admin/QuizView.php:388
+#: src/Admin/ReportCsv.php:744
+msgid "fail"
+msgstr ""
+
+#: src/Admin/QuizView.php:391
+#: src/Admin/ReportCsv.php:747
+msgid "removed profile"
+msgstr ""
+
+#: src/Admin/QuizView.php:391
+#: src/Admin/ReportCsv.php:747
+msgid "removed outcome"
+msgstr ""
+
+#: src/Admin/QuizView.php:407
+msgid "A tie gives an attempt more than one profile: percentages can add up to more than 100%."
+msgstr ""
+
+#: src/Admin/QuizView.php:407
+msgid "A tie gives an attempt more than one outcome: percentages can add up to more than 100%."
+msgstr ""
+
+#. translators: %s: number of attempts.
+#: src/Admin/QuizView.php:413
+#, php-format
+msgid "%s attempt has no profile on this scale."
+msgid_plural "%s attempts have no profile on this scale."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of attempts.
+#: src/Admin/QuizView.php:413
+#, php-format
+msgid "%s attempt has no outcome on this scale."
+msgid_plural "%s attempts have no outcome on this scale."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/QuizView.php:453
+#: src/Admin/QuizView.php:455
+#: src/Admin/ReportCsv.php:773
+msgid "Questions"
+msgstr ""
+
+#: src/Admin/QuizView.php:457
+#: src/Admin/ReportPage.php:448
+msgid "Answered"
+msgstr ""
+
+#: src/Admin/QuizView.php:458
+#: src/Admin/ReportCsv.php:795
+msgid "Correct"
+msgstr ""
+
+#: src/Admin/QuizView.php:459
+#: src/Admin/ReportCsv.php:804
+msgid "Partly correct"
+msgstr ""
+
+#: src/Admin/QuizView.php:460
+#: src/Admin/ReportCsv.php:813
+msgid "Wrong"
+msgstr ""
+
+#: src/Admin/QuizView.php:461
+#: src/Admin/QuizView.php:654
+#: src/Admin/ReportCsv.php:822
+msgid "Difficulty"
+msgstr ""
+
+#: src/Admin/QuizView.php:462
+#: src/Admin/QuizView.php:660
+#: src/Admin/ReportCsv.php:829
+msgid "Discrimination"
+msgstr ""
+
+#: src/Admin/QuizView.php:463
+#: src/Admin/QuizView.php:666
+#: src/Admin/ReportCsv.php:838
+msgid "Most common wrong answer"
+msgstr ""
+
+#: src/Admin/QuizView.php:464
+#: src/Admin/QuizView.php:667
+#: src/Admin/ReportCsv.php:848
+msgid "Not shown"
+msgstr ""
+
+#: src/Admin/QuizView.php:466
+#: src/Admin/QuizView.php:668
+#: src/Admin/ReportCsv.php:855
+msgid "Not recorded"
+msgstr ""
+
+#. translators: %s: minimum number of answers.
+#: src/Admin/QuizView.php:476
+#, php-format
+msgid "Difficulty and discrimination labels appear from %s answers to a question; partly correct answers count as half."
+msgstr ""
+
+#: src/Admin/QuizView.php:492
+msgid "Questions to review"
+msgstr ""
+
+#: src/Admin/QuizView.php:493
+msgid "Respondents who did well on the rest of the quiz got these questions wrong more often than the others: check the correct answer, the points and the wording. They are first in the table."
+msgstr ""
+
+#. translators: 1: question, 2: discrimination index (negative number).
+#: src/Admin/QuizView.php:496
+#, php-format
+msgid "%1$s (discrimination %2$s)"
+msgstr ""
+
+#: src/Admin/QuizView.php:514
+#: src/Admin/ReportCsv.php:779
+msgid "to review"
+msgstr ""
+
+#: src/Admin/QuizView.php:517
+#: src/Admin/ReportCsv.php:782
+msgid "question bank"
+msgstr ""
+
+#: src/Admin/QuizView.php:519
+#: src/Admin/ReportCsv.php:785
+msgid "no longer in the form"
+msgstr ""
+
+#: src/Admin/QuizView.php:523
+msgid "Not scored: no correct answer is set."
+msgstr ""
+
+#. translators: %s: question ID in the question bank.
+#: src/Admin/QuizView.php:556
+#, php-format
+msgid "Question #%s of the question bank (deleted)"
+msgstr ""
+
+#. translators: %s: question ID in the question bank.
+#: src/Admin/QuizView.php:558
+#, php-format
+msgid "Question #%s of the question bank"
+msgstr ""
+
+#. translators: %s: field ID.
+#: src/Admin/QuizView.php:562
+#: src/Admin/ReportView.php:192
+#, php-format
+msgid "Removed question (field %s)"
+msgstr ""
+
+#. translators: %s: field ID.
+#: src/Admin/QuizView.php:566
+#: src/Admin/ReportView.php:197
+#, php-format
+msgid "Question %s"
+msgstr ""
+
+#: src/Admin/QuizView.php:587
+#: src/Admin/ReportCsv.php:896
+msgid "hard"
+msgstr ""
+
+#: src/Admin/QuizView.php:588
+#: src/Admin/ReportCsv.php:897
+msgid "easy"
+msgstr ""
+
+#: src/Admin/QuizView.php:589
+#: src/Admin/ReportCsv.php:898
+msgid "medium"
+msgstr ""
+
+#. translators: 1: difficulty index, 2: label.
+#. translators: 1: discrimination index, 2: label.
+#: src/Admin/QuizView.php:594
+#: src/Admin/QuizView.php:621
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: src/Admin/QuizView.php:607
+msgid "— (too few answers)"
+msgstr ""
+
+#: src/Admin/QuizView.php:610
+#: src/Admin/ReportCsv.php:903
+msgid "not measurable: same result for everyone"
+msgstr ""
+
+#: src/Admin/QuizView.php:614
+#: src/Admin/ReportCsv.php:899
+msgid "negative"
+msgstr ""
+
+#: src/Admin/QuizView.php:615
+#: src/Admin/ReportCsv.php:900
+msgid "weak"
+msgstr ""
+
+#: src/Admin/QuizView.php:616
+#: src/Admin/ReportCsv.php:901
+msgid "fair"
+msgstr ""
+
+#: src/Admin/QuizView.php:617
+#: src/Admin/ReportCsv.php:902
+msgid "good"
+msgstr ""
+
+#: src/Admin/QuizView.php:635
+#: src/Admin/ReportCsv.php:839
+msgid "(removed option)"
+msgstr ""
+
+#. translators: 1: option label, 2: percentage of the wrong answers.
+#: src/Admin/QuizView.php:637
+#, php-format
+msgid "%1$s (%2$s of wrong answers)"
+msgstr ""
+
+#: src/Admin/QuizView.php:639
+msgid "— tied with another option"
+msgstr ""
+
+#: src/Admin/QuizView.php:651
+msgid "Completed entries of the quiz in the period. Entries waiting for a payment or cancelled are not counted."
+msgstr ""
+
+#: src/Admin/QuizView.php:652
+msgid "Attempts whose outcome is marked as a pass, out of those with a pass or fail outcome."
+msgstr ""
+
+#: src/Admin/QuizView.php:653
+msgid "The bands of the main scale as they are now, applied to the score of every attempt. The outcomes table shows instead the outcome each attempt received when it was submitted."
+msgstr ""
+
+#. translators: 1: threshold for hard questions, 2: threshold for easy questions.
+#: src/Admin/QuizView.php:656
+#, php-format
+msgid "Share of correct answers, from 0 to 1, with partly correct answers as half. Hard below %1$s, easy above %2$s."
+msgstr ""
+
+#. translators: 1: threshold for weak, 2: threshold for good.
+#: src/Admin/QuizView.php:662
+#, php-format
+msgid "How well the question separates strong and weak respondents: the correlation between the answer to this question and the score on the rest of the quiz, from -1 to 1. Negative means that strong respondents get it wrong more often: check it. Weak below %1$s, good from %2$s."
+msgstr ""
+
+#: src/Admin/QuizView.php:666
+msgid "The wrong option chosen most often, for single-choice questions. A wrong option chosen very often may be ambiguous."
+msgstr ""
+
+#: src/Admin/QuizView.php:667
+msgid "Attempts without the question: hidden by a condition, left out by a random selection, or added to the quiz later."
+msgstr ""
+
+#: src/Admin/QuizView.php:668
+msgid "Attempts whose answer details are incomplete and do not include the question. For questions from the question bank or removed from the form it is an upper limit."
+msgstr ""
+
+#: src/Admin/QuizView.php:672
+msgid "For each outcome or band, the share of its attempts that match the lead rule of the form."
+msgstr ""
+
+#: src/Admin/QuizView.php:675
+#: src/Admin/ReportPage.php:466
+msgid "How to read these results"
+msgstr ""
+
+#. translators: 1: lower score, 2: upper score.
+#: src/Admin/QuizView.php:726
+#: src/Admin/ReportCsv.php:925
+#, php-format
+msgid "%1$s to %2$s"
+msgstr ""
+
+#. translators: 1: lower score, 2: upper score (not included).
+#: src/Admin/QuizView.php:728
+#: src/Admin/QuizView.php:753
+#: src/Admin/ReportCsv.php:927
+#: src/Admin/ReportCsv.php:952
+#, php-format
+msgid "%1$s to under %2$s"
+msgstr ""
+
+#: src/Admin/QuizView.php:741
+#: src/Admin/ReportCsv.php:940
+msgid "Any score"
+msgstr ""
+
+#. translators: %s: score.
+#: src/Admin/QuizView.php:745
+#: src/Admin/ReportCsv.php:944
+#, php-format
+msgid "Under %s"
+msgstr ""
+
+#. translators: %s: score.
+#: src/Admin/QuizView.php:749
+#: src/Admin/ReportCsv.php:948
+#, php-format
+msgid "%s and above"
+msgstr ""
+
+#. translators: %s: percentage number.
+#: src/Admin/QuizView.php:765
+#: src/Admin/ReportView.php:753
+#, php-format
+msgid "%s%%"
+msgstr ""
+
+#. translators: 1: number, 2: percentage.
+#. translators: 1: percentage, 2: number.
+#. translators: 1: choice of the Likert scale, 2: its position on the scale.
+#. translators: 1: percentage, 2: number of leads.
+#: src/Admin/QuizView.php:813
+#: src/Admin/QuizView.php:825
+#: src/Admin/ReportCsv.php:322
+#: src/Admin/ReportView.php:768
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: lower bound, 2: upper bound (percentages).
+#: src/Admin/QuizView.php:836
+#: src/Admin/ReportPage.php:295
+#: src/Admin/ReportView.php:818
+#, php-format
+msgid "%1$s–%2$s%%"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:76
+msgid "Sorry, you are not allowed to see these results."
+msgstr ""
+
+#: src/Admin/ReportCsv.php:86
+msgid "This form does not exist or does not use metrics."
+msgstr ""
+
+#. translators: 1: form title, 2: form ID.
+#: src/Admin/ReportCsv.php:189
+#: src/Admin/SettingsPage.php:281
+msgid "Form"
+msgstr ""
+
+#. translators: 1: form title, 2: form ID.
+#: src/Admin/ReportCsv.php:189
+#, php-format
+msgid "%1$s (ID %2$d)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:191
+#: src/Admin/ReportPage.php:173
+msgid "Period"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:191
+#: src/Admin/ReportPage.php:146
+msgid "All time"
+msgstr ""
+
+#. translators: 1: first day, 2: last day, 3: number of entries or attempts.
+#: src/Admin/ReportCsv.php:197
+msgid "Compared with"
+msgstr ""
+
+#. translators: 1: first day, 2: last day, 3: number of entries or attempts.
+#: src/Admin/ReportCsv.php:197
+#, php-format
+msgid "%1$s – %2$s (%3$s)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:200
+msgid "Exported"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:219
+#: src/Admin/ReportCsv.php:298
+#: src/Admin/ReportPage.php:352
+#: src/Admin/ReportView.php:120
+#: src/Admin/ReportView.php:493
+#: src/Admin/ReportView.php:569
+msgid "Answers"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:219
+#: src/Admin/SettingsPage.php:283
+msgid "Entries"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:222
+#: src/Admin/ReportPage.php:288
+msgid "Completions"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:224
+msgid "Conversion rate (%)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:226
+msgid "Conversion rate: margin of error (95%)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:229
+msgid "Previous conversion rate (%)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:235
+#: src/Admin/ReportPage.php:487
+msgid "Hidden from this report"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:240
+#: src/Admin/ReportView.php:119
+#: src/Admin/ReportView.php:791
+#: src/Fields/FieldTypes.php:240
+#: src/Fields/LikertRowField.php:91
+msgid "Statement"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:241
+#: src/Admin/ReportCsv.php:537
+msgid "Answer"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:242
+msgid "Kind"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:243
+#: src/Admin/ReportCsv.php:538
+msgid "Value"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:244
+#: src/Admin/ReportCsv.php:539
+msgid "Count"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:245
+#: src/Admin/ReportCsv.php:540
+msgid "Percent"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:246
+#: src/Admin/ReportCsv.php:541
+msgid "Base"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:247
+msgid "Counted as"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:248
+msgid "Share of all choices (%)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:251
+#: src/Admin/ReportCsv.php:545
+msgid "Margin of error (95%): low"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:252
+#: src/Admin/ReportCsv.php:546
+msgid "Margin of error (95%): high"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:255
+#: src/Admin/ReportCsv.php:549
+msgid "Previous value"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:256
+msgid "Previous count"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:257
+msgid "Previous percent"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:258
+#: src/Admin/ReportCsv.php:550
+#: src/Admin/ReportPage.php:453
+#: src/Admin/ReportView.php:412
+msgid "Change"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:262
+#: src/Admin/ReportCsv.php:554
+msgid "Became leads (%)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:288
+msgid "statistic"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:304
+#: src/Admin/ReportCsv.php:414
+#: src/Admin/ReportCsv.php:677
+#: src/Admin/ReportView.php:121
+msgid "Average"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:312
+#: src/Admin/ReportCsv.php:421
+#: src/Admin/ReportCsv.php:684
+#: src/Admin/ReportView.php:122
+msgid "Median"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:326
+msgid "choice"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:336
+#: src/Admin/ReportView.php:130
+msgid "Other values"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:348
+msgid "rows"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:348
+msgid "respondents"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:352
+msgid "Respondents who answered"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:357
+#: src/Admin/ReportPage.php:449
+msgid "Left it blank"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:362
+#: src/Admin/ReportPage.php:450
+msgid "Did not see it"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:368
+msgid "Answered rows"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:375
+msgid "Answered rows that belong to leads (%)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:375
+msgid "Respondents who are leads (%)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:386
+#: src/Fields/NpsField.php:60
+#: src/Fields/UnavailableNpsField.php:66
+#: src/Fields/UnavailableNpsField.php:72
+msgid "Net Promoter Score"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:398
+msgid "Detractors"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:399
+msgid "Passives"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:400
+msgid "Promoters"
+msgstr ""
+
+#. translators: 1: Net Promoter Score category, 2: lowest score, 3: highest score.
+#: src/Admin/ReportCsv.php:405
+#, php-format
+msgid "%1$s (%2$d–%3$d)"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:406
+msgid "NPS category"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:429
+msgid "score"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:429
+#: src/Admin/ReportView.php:298
+msgid "rating"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:447
+#: src/Admin/ReportView.php:715
+msgid "removed option"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:447
+#: src/Admin/ReportView.php:717
+msgid "other value"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:447
+msgid "option"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:532
+#: src/Admin/ReportPage.php:351
+msgid "Quiz results"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:535
+msgid "Section"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:536
+msgid "Item"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:542
+msgid "Note"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:601
+msgid "points"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:611
+msgid "% of the maximum"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:674
+msgid "no longer in the quiz"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:716
+msgid "margin of error of the leads"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:725
+msgid "Below the first band"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:766
+msgid "No profile"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:766
+msgid "No outcome"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:788
+msgid "not scored: no correct answer is set"
+msgstr ""
+
+#: src/Admin/ReportCsv.php:842
+msgid "tied with another option"
+msgstr ""
+
+#: src/Admin/ReportPage.php:39
+msgid "← All forms"
+msgstr ""
+
+#: src/Admin/ReportPage.php:44
+#: src/Admin/SettingsPage.php:148
+#: src/Admin/SettingsPage.php:189
+msgid "Quiz & Survey Metrics"
+msgstr ""
+
+#: src/Admin/ReportPage.php:45
+msgid "This form does not exist or does not use metrics. Turn on \"Quiz & survey metrics\" in the Features settings of the form."
+msgstr ""
+
+#. translators: %s: form title.
+#: src/Admin/ReportPage.php:58
+#, php-format
+msgid "Results: %s"
+msgstr ""
+
+#: src/Admin/ReportPage.php:91
+msgid "No entries yet: results appear after the first submission."
+msgstr ""
+
+#: src/Admin/ReportPage.php:91
+msgid "No entries in this period. Choose a longer period or \"All time\"."
+msgstr ""
+
+#: src/Admin/ReportPage.php:93
+msgid "All the questions of this form are hidden from this report."
+msgstr ""
+
+#: src/Admin/ReportPage.php:95
+msgid "This form has no questions that can be analyzed yet: radio buttons, dropdowns, checkboxes, ratings, Net Promoter Score and Likert scale questions are."
+msgstr ""
+
+#: src/Admin/ReportPage.php:116
+#: src/Admin/ReportPage.php:337
+#: src/Admin/ReportPage.php:385
+msgid "Open the list of forms"
+msgstr ""
+
+#. translators: %s: percentage.
+#: src/Admin/ReportPage.php:121
+#, php-format
+msgid "The metrics of this form are being rebuilt from the saved entries (%s%% done): the figures below may be incomplete until it ends. Reload the page to update them."
+msgstr ""
+
+#: src/Admin/ReportPage.php:124
+msgid "Rebuild the metrics of this form to correct the figures."
+msgstr ""
+
+#: src/Admin/ReportPage.php:127
+msgid "The rebuild of these metrics was interrupted: the figures may be incomplete. Start it again with \"Rebuild metrics\"."
+msgstr ""
+
+#: src/Admin/ReportPage.php:130
+msgid "The metrics of this form are waiting to be calculated from the saved entries: the figures may be incomplete for a few minutes."
+msgstr ""
+
+#: src/Admin/ReportPage.php:147
+msgid "Last 7 days"
+msgstr ""
+
+#: src/Admin/ReportPage.php:148
+msgid "Last 30 days"
+msgstr ""
+
+#: src/Admin/ReportPage.php:149
+msgid "Last 90 days"
+msgstr ""
+
+#: src/Admin/ReportPage.php:150
+msgid "Last 12 months"
+msgstr ""
+
+#: src/Admin/ReportPage.php:151
+#: src/Admin/ReportPage.php:175
+msgid "Custom range"
+msgstr ""
+
+#: src/Admin/ReportPage.php:154
+msgid "Form order"
+msgstr ""
+
+#: src/Admin/ReportPage.php:155
+msgid "Most chosen first"
+msgstr ""
+
+#: src/Admin/ReportPage.php:158
+msgid "Bars"
+msgstr ""
+
+#: src/Admin/ReportPage.php:159
+msgid "Donut and bars"
+msgstr ""
+
+#: src/Admin/ReportPage.php:162
+msgid "Report options"
+msgstr ""
+
+#: src/Admin/ReportPage.php:175
+msgid "(used with \"Custom range\")"
+msgstr ""
+
+#: src/Admin/ReportPage.php:176
+msgid "From"
+msgstr ""
+
+#: src/Admin/ReportPage.php:177
+msgid "To"
+msgstr ""
+
+#: src/Admin/ReportPage.php:181
+msgid "Order of options"
+msgstr ""
+
+#: src/Admin/ReportPage.php:182
+msgid "Single-choice charts"
+msgstr ""
+
+#: src/Admin/ReportPage.php:185
+msgid "Compare with the previous period"
+msgstr ""
+
+#: src/Admin/ReportPage.php:186
+msgid "Same number of days just before. Not available with \"All time\"."
+msgstr ""
+
+#: src/Admin/ReportPage.php:187
+msgid "Show the margin of error"
+msgstr ""
+
+#: src/Admin/ReportPage.php:190
+msgid "Apply"
+msgstr ""
+
+#: src/Admin/ReportPage.php:191
+msgid "Print"
+msgstr ""
+
+#: src/Admin/ReportPage.php:193
+msgid "Download CSV"
+msgstr ""
+
+#: src/Admin/ReportPage.php:228
+#: src/Admin/ReportPage.php:419
+msgid "Period: all time."
+msgstr ""
+
+#. translators: 1: first day, 2: last day.
+#: src/Admin/ReportPage.php:230
+#: src/Admin/ReportPage.php:421
+#, php-format
+msgid "Period: %1$s – %2$s."
+msgstr ""
+
+#. translators: 1: number of entries, 2: date of the first entry, 3: date of the last entry.
+#: src/Admin/ReportPage.php:235
+#, php-format
+msgid "Includes %1$s entry, from %2$s to %3$s."
+msgid_plural "Includes %1$s entries, from %2$s to %3$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of entries.
+#: src/Admin/ReportPage.php:244
+#, php-format
+msgid "%s of them arrived before metrics were turned on for this form and was added from the saved entries."
+msgid_plural "%s of them arrived before metrics were turned on for this form and were added from the saved entries."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: first day, 2: last day, 3: number of entries.
+#: src/Admin/ReportPage.php:253
+#, php-format
+msgid "Compared with %1$s – %2$s (%3$s entry)."
+msgid_plural "Compared with %1$s – %2$s (%3$s entries)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ReportPage.php:276
+msgid "No lead rule: to see completions, leads and the conversion rate, set a rule in the \"Quiz & survey metrics\" box of the form."
+msgstr ""
+
+#: src/Admin/ReportPage.php:278
+#: src/Admin/ReportPage.php:490
+msgid "Edit the form"
+msgstr ""
+
+#: src/Admin/ReportPage.php:290
+msgid "Conversion rate"
+msgstr ""
+
+#: src/Admin/ReportPage.php:300
+msgid "No entries"
+msgstr ""
+
+#. translators: %s: number of entries.
+#: src/Admin/ReportPage.php:320
+#, php-format
+msgid "Small sample (%s entry): the conversion rate can change a lot with a few more entries."
+msgid_plural "Small sample (%s entries): the conversion rate can change a lot with a few more entries."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ReportPage.php:335
+msgid "Lead figures are being recalculated with the new rule: until the rebuild finishes they mix the old and the new rule."
+msgstr ""
+
+#: src/Admin/ReportPage.php:338
+msgid "Lead figures were counted with a previous rule. Use \"Rebuild metrics\" for this form in the list of forms."
+msgstr ""
+
+#: src/Admin/ReportPage.php:355
+msgid "Report sections"
+msgstr ""
+
+#: src/Admin/ReportPage.php:390
+msgid "Quiz results need Quizzes & Scoring 1.1.0 or later, active on this site. Until then, the figures below are the ones already counted, with the IDs of scales and outcomes instead of their names, and new entries are counted without quiz details."
+msgstr ""
+
+#: src/Admin/ReportPage.php:392
+msgid "The quiz is turned off for this form: these are the results of earlier attempts."
+msgstr ""
+
+#: src/Admin/ReportPage.php:396
+msgid "The quiz changed after these figures were counted (Quizzes & Scoring turned on or off, or another main or scoring scale): use \"Rebuild metrics\" for this form to count them again."
+msgstr ""
+
+#. translators: 1: first day, 2: last day, 3: number of attempts.
+#: src/Admin/ReportPage.php:428
+#, php-format
+msgid "Compared with %1$s – %2$s (%3$s attempt)."
+msgid_plural "Compared with %1$s – %2$s (%3$s attempts)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ReportPage.php:447
+msgid "Entries counted"
+msgstr ""
+
+#: src/Admin/ReportPage.php:447
+msgid "Completed entries of the period. Entries waiting for a payment or cancelled are not counted; deleted entries leave the results at once."
+msgstr ""
+
+#: src/Admin/ReportPage.php:448
+msgid "Respondents who saw the question and answered it. Percentages are calculated on this number."
+msgstr ""
+
+#: src/Admin/ReportPage.php:449
+msgid "Respondents who saw the question and did not answer it."
+msgstr ""
+
+#: src/Admin/ReportPage.php:450
+msgid "Entries without the question: hidden by a condition, on a skipped page, or added to the form later."
+msgstr ""
+
+#: src/Admin/ReportPage.php:451
+msgid "The range where the real percentage most likely lies (Wilson interval). It narrows as answers grow."
+msgstr ""
+
+#: src/Admin/ReportPage.php:452
+msgid "Small sample"
+msgstr ""
+
+#: src/Admin/ReportPage.php:452
+msgid "Fewer than 30 answers: a few more responses can change the percentages a lot."
+msgstr ""
+
+#: src/Admin/ReportPage.php:453
+msgid "Difference with the previous period, in percentage points (pts) for options and in rating points for averages."
+msgstr ""
+
+#: src/Admin/ReportPage.php:454
+msgid "Removed option, other value"
+msgstr ""
+
+#: src/Admin/ReportPage.php:454
+msgid "Answers to options deleted from the form, and values that match no option (for example imported entries). A renamed option keeps its answers and shows its earlier labels."
+msgstr ""
+
+#: src/Admin/ReportPage.php:458
+msgid "Net Promoter Score (NPS)"
+msgstr ""
+
+#: src/Admin/ReportPage.php:458
+msgid "Promoters (scores 9 and 10) minus detractors (0 to 6), as a share of everyone who answered: from −100 (all detractors) to +100 (all promoters). Passives (7 and 8) count only in the total. Its margin of error and its change are in points."
+msgstr ""
+
+#: src/Admin/ReportPage.php:462
+msgid "Completions, leads, conversion rate"
+msgstr ""
+
+#: src/Admin/ReportPage.php:462
+msgid "Completions are the entries counted. Leads are the completions that match the lead rule of the form; the conversion rate is leads divided by completions."
+msgstr ""
+
+#: src/Admin/ReportPage.php:463
+msgid "For each option, the share of the respondents who chose it and are leads. Compare it with the overall rate under the table: an option well above it brings more leads."
+msgstr ""
+
+#: src/Admin/ReportPage.php:488
+msgid "These questions keep their data: show them again in the \"Quiz & survey metrics\" box of the form and their figures come back at once."
+msgstr ""
+
+#: src/Admin/ReportPage.php:513
+msgid "Not analyzed in this version"
+msgstr ""
+
+#: src/Admin/ReportPage.php:514
+msgid "Text, numbers, dates and other free answers are not summarized here; read them in Entries."
+msgstr ""
+
+#. translators: %s: percentage.
+#: src/Admin/ReportView.php:59
+#, php-format
+msgid "Overall, %s of the answered rows belong to leads."
+msgstr ""
+
+#. translators: %s: percentage.
+#: src/Admin/ReportView.php:61
+#, php-format
+msgid "Overall, %s of those who answered this question are leads."
+msgstr ""
+
+#. translators: 1: number of statements, 2: lowest choice of the scale, 3: highest choice, 4: number of choices.
+#: src/Admin/ReportView.php:95
+#, php-format
+msgid "Likert scale: %1$s statement, %4$s choices from \"%2$s\" (1) to \"%3$s\" (%4$s)."
+msgid_plural "Likert scale: %1$s statements, %4$s choices from \"%2$s\" (1) to \"%3$s\" (%4$s)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ReportView.php:96
+msgid "Likert scale."
+msgstr ""
+
+#: src/Admin/ReportView.php:97
+msgid "Averages and medians use the position of each choice on the scale."
+msgstr ""
+
+#: src/Admin/ReportView.php:124
+msgid "Previous average"
+msgstr ""
+
+#: src/Admin/ReportView.php:157
+msgid "Other values: answers with a choice that is no longer on the scale. They are not part of the averages."
+msgstr ""
+
+#. translators: %s: field ID.
+#: src/Admin/ReportView.php:177
+#, php-format
+msgid "Statement %s"
+msgstr ""
+
+#: src/Admin/ReportView.php:214
+msgid "Net Promoter Score, from 0 to 10."
+msgstr ""
+
+#. translators: %s: highest value of the scale.
+#: src/Admin/ReportView.php:218
+#, php-format
+msgid "Rating from 1 to %s."
+msgstr ""
+
+#: src/Admin/ReportView.php:219
+msgid "Rating."
+msgstr ""
+
+#: src/Admin/ReportView.php:221
+msgid "Multiple choice."
+msgstr ""
+
+#: src/Admin/ReportView.php:223
+msgid "Single choice."
+msgstr ""
+
+#: src/Admin/ReportView.php:228
+msgid "In a repeating group: every row is counted."
+msgstr ""
+
+#: src/Admin/ReportView.php:229
+msgid "In a repeating group: each respondent is counted once per option, however many rows chose it."
+msgstr ""
+
+#: src/Admin/ReportView.php:235
+msgid "This field is no longer in the form: its answers stay in the report."
+msgstr ""
+
+#. translators: %s: date.
+#: src/Admin/ReportView.php:237
+#, php-format
+msgid "This field was removed from the form on %s: its answers stay in the report."
+msgstr ""
+
+#: src/Admin/ReportView.php:254
+msgid "removed"
+msgstr ""
+
+#. translators: %s: earlier question type, e.g. "single choice".
+#: src/Admin/ReportView.php:273
+#, php-format
+msgid "This question was a %s before."
+msgstr ""
+
+#. translators: 1: earlier question type, e.g. "single choice", 2: date.
+#: src/Admin/ReportView.php:275
+#, php-format
+msgid "This question was a %1$s until %2$s."
+msgstr ""
+
+#. translators: %s: number of entries.
+#: src/Admin/ReportView.php:281
+#, php-format
+msgid "%s earlier answer, recorded with the previous type, is not included in these figures."
+msgid_plural "%s earlier answers, recorded with the previous type, are not included in these figures."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ReportView.php:295
+msgid "single-choice question"
+msgstr ""
+
+#: src/Admin/ReportView.php:296
+msgid "dropdown"
+msgstr ""
+
+#: src/Admin/ReportView.php:297
+msgid "multiple-choice question"
+msgstr ""
+
+#: src/Admin/ReportView.php:299
+msgid "Net Promoter Score question"
+msgstr ""
+
+#: src/Admin/ReportView.php:300
+#: src/Fields/LikertRowField.php:53
+msgid "Likert statement"
+msgstr ""
+
+#: src/Admin/ReportView.php:303
+msgid "different type of question"
+msgstr ""
+
+#. translators: %s: number of respondents.
+#: src/Admin/ReportView.php:329
+#, php-format
+msgid "%s respondent answered"
+msgid_plural "%s respondents answered"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of respondents.
+#: src/Admin/ReportView.php:331
+#, php-format
+msgid "%s left it blank"
+msgid_plural "%s left it blank"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of entries.
+#: src/Admin/ReportView.php:333
+#, php-format
+msgid "%s did not see it"
+msgid_plural "%s did not see it"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of rows.
+#: src/Admin/ReportView.php:338
+#, php-format
+msgid "%s answered row"
+msgid_plural "%s answered rows"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ReportView.php:355
+msgid "No answers in this period."
+msgstr ""
+
+#. translators: %s: number of answers.
+#: src/Admin/ReportView.php:358
+#, php-format
+msgid "Very small sample (%s):"
+msgstr ""
+
+#. translators: %s: number of answers.
+#: src/Admin/ReportView.php:358
+msgid "percentages can change a lot with a few more responses. Read them as individual answers, not as a trend."
+msgstr ""
+
+#. translators: %s: number of answers.
+#: src/Admin/ReportView.php:361
+#, php-format
+msgid "Small sample (%s):"
+msgstr ""
+
+#. translators: %s: number of answers.
+#: src/Admin/ReportView.php:361
+msgid "percentages can change a lot with a few more responses."
+msgstr ""
+
+#: src/Admin/ReportView.php:380
+msgid "This question has no options."
+msgstr ""
+
+#: src/Admin/ReportView.php:401
+msgid "Option"
+msgstr ""
+
+#: src/Admin/ReportView.php:402
+msgid "Respondents"
+msgstr ""
+
+#: src/Admin/ReportView.php:402
+msgid "Rows"
+msgstr ""
+
+#: src/Admin/ReportView.php:403
+msgid "% of respondents who answered"
+msgstr ""
+
+#: src/Admin/ReportView.php:403
+msgid "% of answered rows"
+msgstr ""
+
+#: src/Admin/ReportView.php:405
+msgid "Share of all choices"
+msgstr ""
+
+#: src/Admin/ReportView.php:448
+msgid "Respondents could choose more than one option: percentages add up to more than 100%."
+msgstr ""
+
+#: src/Admin/ReportView.php:450
+msgid "Respondents could give a different answer in each row: percentages can add up to more than 100%."
+msgstr ""
+
+#. translators: %s: average rating.
+#: src/Admin/ReportView.php:474
+#, php-format
+msgid "Average: %s"
+msgstr ""
+
+#. translators: %s: median rating.
+#: src/Admin/ReportView.php:476
+#, php-format
+msgid "Median: %s"
+msgstr ""
+
+#: src/Admin/ReportView.php:481
+msgid "Previous period: no ratings"
+msgstr ""
+
+#. translators: 1: previous average rating, 2: change.
+#. translators: 1: previous Net Promoter Score, 2: change.
+#: src/Admin/ReportView.php:483
+#: src/Admin/ReportView.php:550
+#, php-format
+msgid "Previous period: %1$s (%2$s)"
+msgstr ""
+
+#: src/Admin/ReportView.php:492
+msgid "Score"
+msgstr ""
+
+#: src/Admin/ReportView.php:492
+msgid "Rating"
+msgstr ""
+
+#: src/Admin/ReportView.php:493
+msgid "Ratings"
+msgstr ""
+
+#: src/Admin/ReportView.php:494
+#: src/Admin/ReportView.php:570
+msgid "% of answers"
+msgstr ""
+
+#: src/Admin/ReportView.php:494
+msgid "% of ratings"
+msgstr ""
+
+#. translators: %s: number of stars.
+#: src/Admin/ReportView.php:505
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Net Promoter Score, from -100 to +100.
+#: src/Admin/ReportView.php:538
+#, php-format
+msgid "Net Promoter Score: %s"
+msgstr ""
+
+#. translators: %s: margin of error in points.
+#: src/Admin/ReportView.php:543
+#, php-format
+msgid "margin of error ±%s"
+msgstr ""
+
+#: src/Admin/ReportView.php:548
+msgid "Previous period: no answers"
+msgstr ""
+
+#. translators: %s: range of scores, e.g. "0–6".
+#: src/Admin/ReportView.php:557
+#, php-format
+msgid "Detractors (%s)"
+msgstr ""
+
+#. translators: %s: range of scores, e.g. "7–8".
+#: src/Admin/ReportView.php:559
+#, php-format
+msgid "Passives (%s)"
+msgstr ""
+
+#. translators: %s: range of scores, e.g. "9–10".
+#: src/Admin/ReportView.php:561
+#, php-format
+msgid "Promoters (%s)"
+msgstr ""
+
+#: src/Admin/ReportView.php:567
+msgid "Net Promoter Score categories"
+msgstr ""
+
+#: src/Admin/ReportView.php:568
+msgid "Category"
+msgstr ""
+
+#. translators: 1: lowest score, 2: highest score.
+#: src/Admin/ReportView.php:578
+#, php-format
+msgid "%1$d–%2$d"
+msgstr ""
+
+#. translators: %s: 0 percentage points.
+#: src/Admin/ReportView.php:624
+#: src/Admin/ReportView.php:839
+msgid "no change"
+msgstr ""
+
+#. translators: %s: change of the Net Promoter Score, in points.
+#: src/Admin/ReportView.php:631
+#, php-format
+msgid "up %s points"
+msgstr ""
+
+#. translators: %s: change of the Net Promoter Score, in points.
+#: src/Admin/ReportView.php:631
+#, php-format
+msgid "down %s points"
+msgstr ""
+
+#. translators: 1: option label, 2: percentage.
+#: src/Admin/ReportView.php:698
+#, php-format
+msgid "Most chosen: %1$s (%2$s)."
+msgstr ""
+
+#. translators: 1: option labels, 2: percentage.
+#: src/Admin/ReportView.php:700
+#, php-format
+msgid "Most chosen, tied: %1$s (%2$s each)."
+msgstr ""
+
+#. translators: %s: earlier labels of the option.
+#: src/Admin/ReportView.php:723
+#, php-format
+msgid "Previously: %s"
+msgstr ""
+
+#: src/Admin/ReportView.php:742
+msgid "(empty value)"
+msgstr ""
+
+#: src/Admin/ReportView.php:742
+msgid "(no label)"
+msgstr ""
+
+#. translators: %s: Likert question title.
+#: src/Admin/ReportView.php:785
+#, php-format
+msgid "Leads by choice: %s"
+msgstr ""
+
+#: src/Admin/ReportView.php:787
+msgid "Leads by choice"
+msgstr ""
+
+#: src/Admin/ReportView.php:788
+msgid "For each statement and choice: the share of the answers with that choice that became leads, and how many leads they are."
+msgstr ""
+
+#: src/Admin/ReportView.php:831
+msgid "no comparison: no answers in the previous period"
+msgstr ""
+
+#. translators: %s: 0 percentage points.
+#. translators: %s: percentage points.
+#: src/Admin/ReportView.php:838
+#: src/Admin/ReportView.php:844
+#, php-format
+msgid "%s pts"
+msgstr ""
+
+#. translators: %s: percentage points.
+#: src/Admin/ReportView.php:847
+#, php-format
+msgid "up %s percentage points"
+msgstr ""
+
+#. translators: %s: percentage points.
+#: src/Admin/ReportView.php:847
+#, php-format
+msgid "down %s percentage points"
+msgstr ""
+
+#. translators: %s: difference of the average.
+#: src/Admin/ReportView.php:849
+#, php-format
+msgid "up %s"
+msgstr ""
+
+#. translators: %s: difference of the average.
+#: src/Admin/ReportView.php:849
+#, php-format
+msgid "down %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:173
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:192
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:198
+msgid "Metrics are off: nothing is recorded and forms show no metrics option. Turn them on below, then enable \"Quiz & survey metrics\" in the Features settings of each form you want to analyze."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:200
+msgid "Metrics are on. Enable \"Quiz & survey metrics\" in the Features settings of each form you want to analyze; results will appear on this page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:209
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:219
+msgid "Turn on metrics for this site"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:220
+msgid "When off, no data is recorded and nothing is added to forms, pages or the form builder. Turning metrics off keeps the data already collected and each form's settings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:227
+msgid "Data"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:228
+msgid "Keep metrics data when the plugin is deleted"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:229
+msgid "If unchecked, deleting the plugin removes its tables and settings. Form entries are never affected."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:234
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:266
+msgid "Forms"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:269
+msgid "No form uses metrics yet."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:273
+msgid "Metrics are calculated from the saved entries. A daily check compares the two counts; \"Rebuild metrics\" recalculates a form from its entries in the background. Reload this page to update the progress."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:279
+msgid "Forms with metrics"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:282
+msgid "Results"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:284
+msgid "Last entry counted"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:285
+msgid "Conversion (all time)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:286
+msgid "Metrics data"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:287
+msgid "Last check"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:289
+msgid "Actions"
+msgstr ""
+
+#. translators: %s: form title.
+#: src/Admin/SettingsPage.php:309
+#, php-format
+msgid "View the results of %s"
+msgstr ""
+
+#. translators: %s: form title.
+#: src/Admin/SettingsPage.php:309
+msgid "View results"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:315
+#: src/Diagnostics/SiteHealth.php:181
+msgid "Not yet"
+msgstr ""
+
+#. translators: %s: form title.
+#: src/Admin/SettingsPage.php:318
+#, php-format
+msgid "Rebuild metrics for %s"
+msgstr ""
+
+#. translators: %s: form title.
+#: src/Admin/SettingsPage.php:318
+msgid "Rebuild metrics"
+msgstr ""
+
+#. translators: %s: form title.
+#: src/Admin/SettingsPage.php:337
+#, php-format
+msgid "Rebuild progress for %s"
+msgstr ""
+
+#. translators: 1: percentage, 2: entries processed, 3: entries to process.
+#: src/Admin/SettingsPage.php:341
+#, php-format
+msgid "Rebuilding: %1$s%% (%2$s of %3$s entries)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:349
+msgid "Counts differ"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:350
+msgid "Rebuild the metrics of this form."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:353
+msgid "Up to date"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:356
+msgid "Rebuild interrupted. Use \"Rebuild metrics\" to start it again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:359
+msgid "Waiting to start"
+msgstr ""
+
+#. translators: 1: list of months, 2: number of other months.
+#: src/Admin/SettingsPage.php:381
+#, php-format
+msgid "%1$s and %2$s other month"
+msgid_plural "%1$s and %2$s other months"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of entries, 2: number of entries in the metrics data.
+#: src/Admin/SettingsPage.php:387
+#, php-format
+msgid "%1$s entries, %2$s in the metrics data."
+msgstr ""
+
+#. translators: %s: number of entries.
+#: src/Admin/SettingsPage.php:394
+#, php-format
+msgid "The totals match (%s entries), but some months are counted differently."
+msgstr ""
+
+#. translators: %s: list of months.
+#: src/Admin/SettingsPage.php:400
+#, php-format
+msgid "Months affected: %s."
+msgstr ""
+
+#. translators: %s: form title.
+#: src/Admin/SettingsPage.php:416
+#, php-format
+msgid "Rebuilding the metrics of \"%s\" in the background. Reports keep showing the current data until it ends."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:418
+msgid "The rebuild could not start: metrics are off for this form, or the background task could not be saved. Try again in a few minutes."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:429
+msgid "Sorry, you are not allowed to rebuild metrics."
+msgstr ""
+
+#. translators: %d: form ID.
+#: src/Admin/SettingsPage.php:458
+#, php-format
+msgid "Form #%d"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:471
+msgid "No lead rule"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:476
+msgid "No entries yet"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:510
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+#. translators: %s: list of missing database tables or columns.
+#: src/Database/Schema.php:312
+#, php-format
+msgid "Logicoo Form Quiz & Survey Metrics could not create its database tables (missing: %s), so it is paused. Check that the database user can create and alter tables: the add-on tries again every 10 minutes, or when you deactivate and activate it again."
+msgstr ""
+
+#: src/Database/Schema.php:313
+msgid "unknown"
+msgstr ""
+
+#. translators: %s: error message returned by the database.
+#: src/Database/Schema.php:318
+#, php-format
+msgid "Database error: %s"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:53
+msgid "Quiz & Survey Metrics database tables"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:60
+#: src/Diagnostics/SiteHealth.php:119
+msgid "Quiz & Survey Metrics data matches the entries"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:73
+#: src/Diagnostics/SiteHealth.php:103
+msgid "Logicoo Form"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:79
+msgid "Quiz & Survey Metrics database tables are ready"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:82
+msgid "The tables used to calculate metrics exist and are up to date."
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:88
+msgid "Quiz & Survey Metrics is paused: its database tables are missing"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:122
+msgid "A daily check compares the entries of each form with the data used for its metrics. The last check found no difference."
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:133
+msgid "Quiz & Survey Metrics data differs from the entries of some forms"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:136
+msgid "The daily check found forms whose metrics do not count the same entries as the form. Another plugin may have changed the entries directly in the database. Metrics of these forms may be inaccurate:"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:137
+msgid "Rebuild the metrics of these forms"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:161
+msgid "Version"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:165
+msgid "Database schema"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:166
+msgid "Missing"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:170
+msgid "Metrics on"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:175
+msgid "Keep data on uninstall"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:180
+msgid "Last daily check (UTC)"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:184
+msgid "Next daily check (UTC)"
+msgstr ""
+
+#: src/Diagnostics/SiteHealth.php:185
+msgid "Not scheduled"
+msgstr ""
+
+#: src/Feature/MetricsFeature.php:48
+msgid "Count the answers of this form and show survey results, lead conversion and quiz statistics in Logicoo Form > Metrics."
+msgstr ""
+
+#: src/Fields/FieldTypes.php:214
+msgid "Text under 0 (leave empty to hide)"
+msgstr ""
+
+#: src/Fields/FieldTypes.php:219
+msgid "Text under 10 (leave empty to hide)"
+msgstr ""
+
+#: src/Fields/FieldTypes.php:235
+#: src/Fields/LikertField.php:76
+msgid "Statements"
+msgstr ""
+
+#: src/Fields/FieldTypes.php:239
+msgid "Add statement"
+msgstr ""
+
+#: src/Fields/FieldTypes.php:245
+msgid "Scale, from lowest to highest"
+msgstr ""
+
+#: src/Fields/FieldTypes.php:249
+msgid "Add choice"
+msgstr ""
+
+#: src/Fields/FieldTypes.php:250
+msgid "Choice"
+msgstr ""
+
+#: src/Fields/LikertField.php:45
+msgid "Likert scale"
+msgstr ""
+
+#: src/Fields/LikertField.php:53
+msgid "How much do you agree with each statement?"
+msgstr ""
+
+#: src/Fields/LikertField.php:55
+msgid "The service met my expectations"
+msgstr ""
+
+#: src/Fields/LikertField.php:56
+msgid "The staff were helpful"
+msgstr ""
+
+#: src/Fields/LikertField.php:57
+msgid "I would use the service again"
+msgstr ""
+
+#: src/Fields/LikertField.php:81
+#: src/Fields/LikertRowField.php:76
+msgid "Scale"
+msgstr ""
+
+#: src/Fields/LikertField.php:93
+msgid "Strongly disagree"
+msgstr ""
+
+#: src/Fields/LikertField.php:94
+msgid "Disagree"
+msgstr ""
+
+#: src/Fields/LikertField.php:95
+msgid "Neutral"
+msgstr ""
+
+#: src/Fields/LikertField.php:96
+msgid "Agree"
+msgstr ""
+
+#: src/Fields/LikertField.php:97
+msgid "Strongly agree"
+msgstr ""
+
+#: src/Fields/LikertRowField.php:95
+msgid "Description"
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Fields/LikertRowField.php:141
+#: src/Fields/NpsField.php:126
+#, php-format
+msgid "The field \"%s\" is required."
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Fields/LikertRowField.php:153
+#, php-format
+msgid "The field \"%s\" contains an invalid value."
+msgstr ""
+
+#: src/Fields/NpsField.php:68
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr ""
+
+#: src/Fields/NpsField.php:69
+msgid "Not at all likely"
+msgstr ""
+
+#: src/Fields/NpsField.php:70
+msgid "Extremely likely"
+msgstr ""
+
+#. translators: %s: field label.
+#: src/Fields/NpsField.php:101
+#, php-format
+msgid "The field \"%s\" must be a score between 0 and 10."
+msgstr ""
+
+#: src/Fields/NpsField.php:153
+msgid "Text under 0"
+msgstr ""
+
+#: src/Fields/NpsField.php:154
+msgid "Text under 10"
+msgstr ""
+
+#: src/Fields/UnavailableNpsField.php:56
+msgid "This rating question is temporarily unavailable, so this form cannot be sent. Please try again later."
+msgstr ""
+
+#: src/Privacy/PrivacyPolicy.php:51
+msgid "For forms with metrics turned on, the site keeps, for each saved entry, its date and status, the choices made, the ratings and scores given, the quiz results and whether the entry counts as a lead. These records are linked to the entry by its ID; text fields, email addresses and IP addresses are not copied."
+msgstr ""
+
+#: src/Privacy/PrivacyPolicy.php:52
+msgid "These records are deleted together with the entry they belong to, also when it is erased with the WordPress personal data tools. Calculated reports, which contain only totals and the texts of questions and choices, can stay in a temporary cache for up to one day."
+msgstr ""
+
+#: src/Privacy/PrivacyPolicy.php:53
+msgid "The add-on sets no cookies, makes no remote calls and includes no tracking."
+msgstr ""
+
+#: src/Support/DependencyGuard.php:74
+msgid "Logicoo Form Quiz & Survey Metrics requires the Logicoo Form plugin to be installed and active."
+msgstr ""
+
+#. translators: 1: required Logicoo Form version, 2: installed Logicoo Form version.
+#: src/Support/DependencyGuard.php:78
+#, php-format
+msgid "Logicoo Form Quiz & Survey Metrics requires Logicoo Form %1$s or later (installed: %2$s). Please update Logicoo Form."
+msgstr ""
